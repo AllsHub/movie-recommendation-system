@@ -1,4 +1,4 @@
-# 🎬 Movie Recommendation System
+# Movie Recommendation System
 
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-FF6F00?logo=tensorflow&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikit-learn&logoColor=white)
@@ -22,7 +22,7 @@ jupyter notebook movie_recommender.ipynb
 
 > The large `ratings.csv` is excluded; download MovieLens (ml-latest-small) and place it under `ml-latest-small/`.
 
-## 👤 Author
+## Author
 
-**Aldo Maretra Putra** — Astronomy student & ML practitioner
-📧 aldomaretraputra7@gmail.com · 🤗 [aldomrtr](https://huggingface.co/aldomrtr) · 🐙 [AllsHub](https://github.com/AllsHub)
+**Aldo Maretra Putra** — Astronomy undergraduate & ML/AI engineer
+[LinkedIn](https://linkedin.com/in/aldomrtr) · [GitHub](https://github.com/AllsHub)
